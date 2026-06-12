@@ -1,0 +1,15 @@
+{
+  "Author": "ItsANoBrainer",
+  "Name": "Player Pings",
+  "Punchline": "Spawn visual markers in the world for yourself and others to see.",
+  "Description": "A plugin that allows spawning VFX markers at world positions and also showing them to other players. Use F1-F4 to spawn different markers.",
+  "RepoUrl": "https://github.com/ItsANoBrainer/FFXIV-PlayerPings",
+  "IconUrl": "https://raw.githubusercontent.com/ItsANoBrainer/FFXIV-PlayerPings/main/DalamudPlugin/PlayerPings/Assets/playerpings_icon.png",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "player",
+    "pings",
+    "markers",
+    "vfx"
+  ]
+}

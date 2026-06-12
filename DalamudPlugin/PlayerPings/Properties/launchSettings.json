@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "PlayerPings": {
+      "commandName": "Project",
+      "hotReloadEnabled": false
+    }
+  }
+}
